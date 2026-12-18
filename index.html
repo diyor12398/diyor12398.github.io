@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title data-zh="Diyorbek “Dior” Makhamajanov · 电子与计算机工程">Diyorbek “Dior” Makhamajanov · Electrical &amp; Computer Engineering</title>
+<meta name="description" content="Diyorbek “Dior” Makhamajanov, electrical and computer engineering student at CUHK-Shenzhen. Projects, experience and contact information.">
+<script>
+const deviceTheme = window.matchMedia('(prefers-color-scheme: dark)')
+let themeMode = 'system'
+try {
+  const saved = localStorage.getItem('portfolio-theme-mode')
+  if (saved === 'light' || saved === 'black') themeMode = saved
+} catch {}
+function applyTheme() {
+  const page = document.documentElement
+  page.dataset.mode = themeMode
+  page.dataset.theme = themeMode === 'system' ? (deviceTheme.matches ? 'black' : 'light') : themeMode
+}
+applyTheme()
+if (deviceTheme.addEventListener) deviceTheme.addEventListener('change', applyTheme)
+else deviceTheme.addListener(applyTheme)
+</script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+<symbol id="download" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M3 15v5h18v-5"/></symbol>
+</svg>
+<header><div class="wrap bar">
+<a href="#top" class="logo" aria-label="Diyorbek “Dior” Makhamajanov home">DM<span>.</span></a>
+<nav id="nav" aria-label="Primary"><a href="#top" aria-current="location" data-zh="首页">Home</a><a href="#about" data-zh="关于我">About</a><a href="#projects" data-zh="项目">Projects</a><a href="#experience" data-zh="经历">Experience</a></nav>
+<div class="preferences">
+<button id="language" lang="zh-CN" title="切换至简体中文">中文</button>
+<div class="theme-picker">
+<select id="theme" aria-label="Theme" title="Theme">
+<option value="system" data-zh="跟随系统">System</option>
+<option value="light" data-zh="浅色">Light</option>
+<option value="black" data-zh="黑色">Black</option>
+</select>
+<svg viewBox="0 0 24 24" aria-hidden="true" class="system"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M12 17v4m-5 0h10"/></svg>
+<svg viewBox="0 0 24 24" aria-hidden="true" class="moon"><path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/></svg>
+<svg viewBox="0 0 24 24" aria-hidden="true" class="sun"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg>
+</div>
+</div>
+<details class="cv"><summary class="btn"><svg><use href="#download"/></svg><span data-zh="下载简历">Download CV</span></summary>
+<div class="options"><a download="Diyorbek-Makhamajanov-CV.pdf" href="CV.pdf" lang="en">English <small>PDF</small></a><a download="Diyorbek-Makhamajanov-CV-ZH.pdf" href="CVZW.pdf" lang="zh">中文 <small>PDF</small></a></div></details>
+<button class="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav"><svg viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20"/></svg></button>
+</div></header>
+<main class="wrap">
+<section class="hero" aria-label="Introduction">
+<div class="intro">
+<div class="status" data-zh="正在寻找实习机会">Open to internships</div>
+<h1>Diyorbek “Dior”<br><span>Makhamajanov</span></h1>
+<p lang="en" class="intro-en">Electrical &amp; Computer Engineering student at <strong data-zh="香港中文大学（深圳）">CUHK-Shenzhen</strong> interested in embedded systems, circuit design, and software development.</p>
+<p lang="zh-CN" class="intro-zh" hidden>我在<strong>香港中文大学（深圳）</strong>攻读电子与计算机工程专业，关注嵌入式系统、电路设计和软件开发。</p>
+<div class="actions"><a class="btn primary" href="mailto:dmahamadjanov06@gmail.com"><svg><use href="#mail"/></svg><span data-zh="联系我">Get in touch</span></a><a class="btn" href="https://www.linkedin.com/in/royiidd" target="_blank" rel="noopener">LinkedIn <svg><use href="#arrow"/></svg></a></div>
+</div>
+<img class="chip" src="chip.svg" alt="" width="600" height="500">
+</section>
+<section id="about"><h2 data-zh="关于我">About me</h2>
+<div class="bio"><img src="portrait.jpg" alt="Diyorbek “Dior” Makhamajanov" width="120" height="120"><div>
+<p data-zh="我获得了香港中文大学（深圳）的全额奖学金，现攻读电子与计算机工程学士学位，预计于 2029 年 5 月毕业。我的课程涵盖电路理论、数字逻辑、数据结构和工程中的人工智能应用。">I’m pursuing a Bachelor of Engineering in Electrical and Computer Engineering at The Chinese University of Hong Kong, Shenzhen on a full scholarship. I expect to graduate in May 2029. My coursework spans circuit theory, digital logic, data structures, and AI for engineering.</p>
+<p data-zh="2019 至 2025 年，我在纳扎尔巴耶夫智力学校学习高等数学、物理和计算机科学。我曾采访哈萨克斯坦南部的温室经营者，了解当地的水资源短缺问题。我还通过学校学生会组织了一场全国性篮球赛。">At Nazarbayev Intellectual Schools (2019–2025), I studied advanced mathematics, physics, and computer science. I interviewed greenhouse owners in southern Kazakhstan about water scarcity and organized a national basketball tournament through my school’s student council.</p>
+<h3 data-zh="开发工具与技术">Tools &amp; technologies</h3><p>Python, C++, JavaScript, HTML/CSS, SQL, Django, scikit-learn, Arduino, Git, Linux</p>
+<h3 data-zh="语言">Languages</h3><p data-zh="我能以母语水平使用乌兹别克语、哈萨克语和俄语，能熟练使用英语工作，也能用土耳其语进行基本的工作交流。目前我正在学习中文。">I speak Uzbek, Kazakh, and Russian at a native level and use English professionally. I can handle basic work conversations in Turkish and am learning Chinese.</p>
+</div></div></section>
+<section id="projects">
+<h2 data-zh="精选项目">Selected projects</h2>
+<div class="cards">
+<button class="card" data-project="unt">
+<span class="art telegram"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49"/><path d="M21 48 75 27Q80 25 79 31L70 74Q69 79 64 76L46 63Q43 61 46 58L66 39Q67 37 65 38L38 55Q36 57 32 56L21 52Q16 50 21 48Z"/></svg></span>
+<span class="cardbody"><b data-zh="UNT 备考聊天机器人">UNT Exam Prep Chatbot</b><svg><use href="#arrow"/></svg><span data-zh="我开发的 Telegram 机器人提供 10,000 道练习题，帮助超过 1,500 名学生备考哈萨克斯坦全国大学入学考试。">More than 1,500 students used my Telegram bot to practice for Kazakhstan’s university entrance exam with 10,000 questions.</span><small>Python · aiogram · Telegram</small></span>
+</button>
+<div class="card event-card"><button class="event-details" data-project="ted">
+<span class="art ted"><span>TED<sup>x</sup></span></span>
+<span class="cardbody"><b>TEDxArgynbekov Street</b><svg><use href="#arrow"/></svg><span data-zh="我为奇姆肯特的 TEDxArgynbekov Street 活动开发了支持手机访问的报名与票务网站。">I built a mobile-friendly registration and ticketing site for TEDxArgynbekov Street in Shymkent.</span><small data-zh="网站开发 · 活动运营">Web development · Event operations</small></span>
+</button>
+<a class="event-link" href="https://www.ted.com/tedx/events/59015" target="_blank" rel="noopener noreferrer"><span data-zh="在 TED 官网查看 2024 年活动组织团队">View the 2024 organizing team on TED.com</span> <svg><use href="#arrow"/></svg></a>
+</div>
+</div>
+</section>
+<section id="experience"><h2 data-zh="经历">Experience</h2>
+<article><time data-zh="2025 年至今">2025 – Present</time><div><h3 data-zh="校园导览员兼校园大使">Campus Tour Guide &amp; Ambassador</h3><strong data-zh="香港中文大学（深圳）">CUHK-Shenzhen</strong><p data-zh="我带领有意报考的学生和国际访客参观校园，介绍学校的学术项目、工程设施和科研实验室。">I introduce prospective students and international visitors to our academic programs, engineering facilities, and research labs.</p></div></article>
+<article><time>2025 – 2026</time><div><h3 data-zh="SAT 在线讲师">Online SAT Instructor</h3><strong>Master Education</strong><p data-zh="我通过线上小组课教授 SAT 阅读、写作和数学，设计专项练习，并跟踪学生的学习进度。">I taught SAT reading, writing, and math in online group classes, designed practice sets, and tracked students’ progress.</p></div></article>
+<article><time>2023 – 2025</time><div><h3 data-zh="全栈开发工程师">Full-Stack Developer</h3><strong data-zh="自由职业">Freelance</strong><p data-zh="我开发并部署了多个电商网站，负责响应式前端、后端服务和数据库集成。">I built and deployed e-commerce sites, connecting responsive storefronts to back-end services and databases.</p></div></article>
+<article><time data-zh="2022 年 9 月至 2024 年 8 月">Sep 2022 – Aug 2024</time><div><h3 data-zh="教育软件开发负责人">Lead Developer, Education Technology</h3><strong data-zh="独立开发者">Self-employed</strong><p data-zh="我开发了课程管理、模拟考试和在线教学工具。其中，UNT 备考机器人为超过 1,500 名学生提供了互动练习和学习进度跟踪功能。">I built web tools for course management, practice tests, and online teaching. My UNT chatbot helped more than 1,500 students practice and track their progress.</p></div></article>
+<article><time>2023 – 2024</time><div><h3 data-zh="STEM 教师兼数学辅导老师">STEM Educator &amp; Mathematics Tutor</h3><strong>Zaytuna Academy</strong><p data-zh="我以小班形式教授代数、物理和解题方法。">I taught algebra, physics, and problem-solving in small groups.</p></div></article>
+</section>
+
+<footer><h2 data-zh="联系我">Get in touch</h2><p data-zh="我正在寻找粤港澳大湾区的工程类实习机会。">I’m looking for engineering internships in the Greater Bay Area.</p>
+<a href="mailto:dmahamadjanov06@gmail.com">dmahamadjanov06@gmail.com <svg><use href="#arrow"/></svg></a>
+<div>© Diyorbek “Dior” Makhamajanov<a href="#top" data-zh="返回顶部 ↑">Back to top ↑</a></div></footer>
+</main>
+<dialog aria-labelledby="title"><form method="dialog"><button aria-label="Close">×</button></form><small></small><h3 id="title"></h3><p></p></dialog>
+<script src="site.js"></script>
+</body></html>
+
+
